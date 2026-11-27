@@ -36,6 +36,20 @@ If you need custom modifications to this system for your device, clone this
 repository and update as described in [Making custom
 systems](https://nerves.hexdocs.pm/customizing-systems.html).
 
+## Igniter
+
+If your project uses [Igniter](https://igniter.hexdocs.pm), this system can be
+added to an existing Nerves project by running:
+
+```sh
+mix igniter.install nerves_system_osd32mp1
+```
+
+This adds `nerves_system_osd32mp1` to the `mix.exs` dependencies for the
+`osd32mp1` target and adds `:osd32mp1` to `@all_targets` if the project has it.
+Existing targets are kept. The installer doesn't have any options. It requires
+Nerves 2.0 or later.
+
 ## Boot Jumpers
 
 The boot jumpers on the OSD32MP1-BRK board should be set like this to boot from
